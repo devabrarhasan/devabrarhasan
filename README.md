@@ -36,7 +36,7 @@ I'm **Md Abrar Hasan**, a passionate Full Stack Web Developer from Khulna, Bangl
 
 <div>
   <p align="left">
-    <a href="https://github.com/abrar12678" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="abrar12678" height="30" width="40" /></a>
+    <a href="https://github.com/devabrarhasan" target="_blank"><img src="https://skillicons.dev/icons?i=github" alt="devabrarhasan" height="30" width="40" /></a>
     <a href="https://www.linkedin.com/in/ab-webdev" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" /></a>
   </p>
 </div>
@@ -47,19 +47,19 @@ I'm **Md Abrar Hasan**, a passionate Full Stack Web Developer from Khulna, Bangl
 ## <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width="35"><b> TECHNOLOGY STACK:</b>
 
 ### Languages:
-[![My Languages](https://skillicons.dev/icons?i=html,css,javascript,typescript)](https://github.com/abrar12678)
+[![My Languages](https://skillicons.dev/icons?i=html,css,javascript,typescript,php)](https://github.com/devabrarhasan)
 
 ### Frontend Frameworks & Libraries:
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind)](https://github.com/abrar12678)
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind)](https://github.com/devabrarhasan)
 
 ### Backend & Runtime:
-[![Backend](https://skillicons.dev/icons?i=nodejs,express)](https://github.com/abrar12678)
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,prisma)](https://github.com/devabrarhasan)
 
 ### Database:
-[![Database](https://skillicons.dev/icons?i=mongodb)](https://github.com/abrar12678)
+[![Database](https://skillicons.dev/icons?i=mongodb,mysql,postgres)](https://github.com/devabrarhasan)
 
 ### Tools & Platforms:
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify)](https://github.com/abrar12678)
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify)](https://github.com/devabrarhasan)
 
 <br/>
 
@@ -68,18 +68,18 @@ I'm **Md Abrar Hasan**, a passionate Full Stack Web Developer from Khulna, Bangl
 
 
 ### GitHub Stats & Top Languages:
-| <a><img align="center" src="https://github-readme-stats.vercel.app/api?username=abrar12678&show_icons=true&theme=swift&hide_border=false&include_all_commits=true&count_private=true" /></a> | <a><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abrar12678&show_icons=true&theme=swift&hide_border=false&include_all_commits=true&count_private=true&layout=compact" /></a> |
+| <a><img align="center" src="https://github-readme-stats.vercel.app/api?username=devabrarhasan&show_icons=true&theme=swift&hide_border=false&include_all_commits=true&count_private=true" /></a> | <a><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devabrarhasan&show_icons=true&theme=swift&hide_border=false&include_all_commits=true&count_private=true&layout=compact" /></a> |
 | ------------- | ------------- |
 
 ### Streak & Trophies:
-| <a><img align="center" src="https://streak-stats.demolab.com/?user=abrar12678&theme=swift&hide_border=false&border_radius=5" /></a> | <a><img align="center" src="https://github-profile-trophy.vercel.app/?username=abrar12678&theme=swift&no-frame=true&no-bg=true&margin-w=4&column=3" /></a> |
+| <a><img align="center" src="https://streak-stats.demolab.com/?user=devabrarhasan&theme=swift&hide_border=false&border_radius=5" /></a> | <a><img align="center" src="https://github-profile-trophy.vercel.app/?username=devabrarhasan&theme=swift&no-frame=true&no-bg=true&margin-w=4&column=3" /></a> |
 | ------------- | ------------- |
 
 ### Contribution Graph:
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abrar12678/abrar12678/gh-pages/github-contribution-graph-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abrar12678/abrar12678/gh-pages/github-contribution-graph-snake.svg">
-  <img alt="github contribution graph" src="https://raw.githubusercontent.com/abrar12678/abrar12678/gh-pages/github-contribution-graph-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devabrarhasan/devabrarhasan/gh-pages/github-contribution-graph-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devabrarhasan/devabrarhasan/gh-pages/github-contribution-graph-snake.svg">
+  <img alt="github contribution graph" src="https://raw.githubusercontent.com/devabrarhasan/devabrarhasan/gh-pages/github-contribution-graph-snake.svg">
 </picture>
 
 <br/>
@@ -91,4 +91,4 @@ I'm **Md Abrar Hasan**, a passionate Full Stack Web Developer from Khulna, Bangl
 ---
 
 <!--- visit count --->
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=abrar12678&label=Profile%20Views&color=4FC3F7&style=flat" alt="abrar12678" /> </p>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=devabrarhasan&label=Profile%20Views&color=4FC3F7&style=flat" alt="devabrarhasan" /> </p>
